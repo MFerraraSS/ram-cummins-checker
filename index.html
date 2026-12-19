@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ram Cummins Tiered Market Checker</title>
+<meta name="description" content="Tiered market price checker for 2013-2018 Ram 2500/3500 6.7 Cummins trucks, G56 manual and 68RFE automatic.">
+<meta name="theme-color" content="#1c2733">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ram Checker">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">2013-2018 Ram 2500 / 3500 &middot; 6.7L Cummins</p>
+    <h1>Tiered Market Checker</h1>
+    <p class="sub">G56 manual &amp; 68RFE automatic, from super-clean built to basic serviced work trucks.
+    Realistic private-party sale ranges &mdash; not specialty-dealer asking prices.</p>
+    <p class="pulse-line" id="pulseLine">Loading market data&hellip;</p>
+    <button id="installBtn" class="install" hidden>Add to Home Screen</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card" aria-labelledby="checkerHeading">
+    <h2 id="checkerHeading">Price a truck</h2>
+    <form id="checkerForm">
+      <div class="grid">
+        <label>Tier
+          <select name="tier" id="tier">
+            <option value="1">Tier 1 &mdash; Super clean built</option>
+            <option value="2">Tier 2 &mdash; Clean modified</option>
+            <option value="3" selected>Tier 3 &mdash; Clean stock</option>
+            <option value="4">Tier 4 &mdash; Basic serviced</option>
+            <option value="5">Tier 5 &mdash; High-mile / work grade</option>
+          </select>
+        </label>
+        <label>Transmission
+          <select name="transmission" id="transmission">
+            <option value="g56">G56 6-speed manual</option>
+            <option value="68rfe" selected>68RFE automatic</option>
+            <option value="aisin">Aisin AS69RC (3500 HO)</option>
+          </select>
+        </label>
+        <label>Model year
+          <select name="year" id="year">
+            <option>2013</option><option>2014</option><option>2015</option>
+            <option selected>2016</option><option>2017</option><option>2018</option>
+          </select>
+        </label>
+        <label>Mileage
+          <input name="miles" id="miles" type="number" inputmode="numeric" min="0" max="600000" step="1000" value="145000">
+        </label>
+        <label>Model
+          <select name="model" id="model">
+            <option value="2500" selected>2500</option>
+            <option value="3500srw">3500 SRW</option>
+            <option value="3500dually">3500 dually</option>
+          </select>
+        </label>
+        <label>Cab
+          <select name="cab" id="cab">
+            <option value="regular">Regular Cab</option>
+            <option value="crew" selected>Crew Cab</option>
+            <option value="mega">Mega Cab</option>
+          </select>
+        </label>
+        <label>Trim
+          <select name="trim" id="trim">
+            <option value="tradesman">Tradesman</option>
+            <option value="slt">SLT</option>
+            <option value="bighorn" selected>Big Horn / Lone Star</option>
+            <option value="laramie">Laramie</option>
+            <option value="longhorn">Longhorn / Limited</option>
+          </select>
+        </label>
+        <label>Drive
+          <select name="drive" id="drive">
+            <option value="4x4" selected>4x4</option>
+            <option value="2wd">2WD</option>
+          </select>
+        </label>
+        <label>Title
+          <select name="title" id="title">
+            <option value="clean" selected>Clean title</option>
+            <option value="rebuilt">Rebuilt / salvage title</option>
+          </select>
+        </label>
+        <label>Build documentation
+          <select name="documentation" id="documentation">
+            <option value="documented">Documented (receipts/photos)</option>
+            <option value="partial">Some documentation</option>
+            <option value="undocumented">Built claimed, no receipts</option>
+            <option value="na" selected>Stock / not applicable</option>
+          </select>
+        </label>
+        <label>Delete / tune status
+          <select name="deleteStatus" id="deleteStatus">
+            <option value="intact" selected>Emissions intact</option>
+            <option value="documented">Deleted/tuned, documented</option>
+            <option value="undocumented">Deleted/tuned, undocumented</option>
+            <option value="emissionsState">Deleted, emissions-inspection state / dealer sale</option>
+          </select>
+        </label>
+        <label>Lift / wheels / tires
+          <select name="lift" id="lift">
+            <option value="stock" selected>Stock</option>
+            <option value="quality">Quality level/small lift, fresh 35s</option>
+            <option value="bigCheap">Big/cheap lift, worn tires</option>
+          </select>
+        </label>
+        <label>Bed
+          <select name="bed" id="bed">
+            <option value="stock" selected>Stock bed</option>
+            <option value="flatbed">Flatbed</option>
+            <option value="qualityFlatbed">Quality bale/flatbed (farm buyer)</option>
+          </select>
+        </label>
+        <label>Rust / region
+          <select name="rust" id="rust">
+            <option value="rustFree">Southern/western, rust-free documented</option>
+            <option value="normal" selected>Normal</option>
+            <option value="surface">Surface frame rust / painted-over</option>
+            <option value="rot">Rocker/cab-corner/bedside rot</option>
+          </select>
+        </label>
+        <label>Interior
+          <select name="interior" id="interior">
+            <option value="mint">Mint</option>
+            <option value="good" selected>Good</option>
+            <option value="worn">Torn/dirty/smoke</option>
+            <option value="leatherSwap">Leather swap in a Tradesman</option>
+          </select>
+        </label>
+        <label>Fresh motor / trans
+          <select name="freshPowertrain" id="freshPowertrain">
+            <option value="none" selected>None / original</option>
+            <option value="documentedMotor">Documented fresh Cummins long block</option>
+            <option value="documentedBuiltTrans">Documented built automatic trans</option>
+            <option value="documentedClutch">Documented G56 dual-disc clutch</option>
+            <option value="documentedBoth">Documented fresh motor + built trans</option>
+            <option value="undocumented">Fresh claimed, no paperwork</option>
+          </select>
+        </label>
+      </div>
+    </form>
+
+    <div class="verdict" id="verdict" aria-live="polite">
+      <p class="verdict-label">Realistic private-party sale</p>
+      <p class="verdict-price" id="verdictPrice">&mdash;</p>
+      <p class="verdict-meta" id="verdictMeta"></p>
+      <ul class="notes" id="verdictNotes"></ul>
+      <table class="breakdown" id="breakdownTable">
+        <thead><tr><th>Line</th><th class="num">Amount</th></tr></thead>
+        <tbody id="breakdownBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>The five tiers</h2>
+    <div id="tierList"></div>
+    <p class="fine">Reference truck for the matrix: 2500 Crew Cab 4x4, SLT/Big Horn, clean title, 2015-16 midpoint.
+    Year, trim, cab, model, drive, title and condition adjustments are applied on top.</p>
+  </section>
+
+  <section class="card">
+    <h2>Price matrix ($k, private-party)</h2>
+    <h3>68RFE automatic</h3>
+    <div class="table-scroll" id="matrixAuto"></div>
+    <h3>G56 6-speed manual</h3>
+    <div class="table-scroll" id="matrixManual"></div>
+    <p class="fine">G56 premium vs the same 68RFE truck: about +$5-8k in clean tiers under 150k miles,
+    +$3-5k at 150-200k, near $0-3k past 200k/work grade. Specialty dealers ask 30-60% above documented
+    private/auction sales for clean G56s &mdash; that is an asking channel, not the private market.</p>
+  </section>
+
+  <section class="card">
+    <h2>Comparable listings behind the numbers</h2>
+    <p class="fine" id="compNote"></p>
+    <div class="table-scroll">
+      <table id="compTable">
+        <thead><tr><th>Type</th><th>Date</th><th>Truck</th><th class="num">Miles</th><th class="num">Price</th><th>Location</th></tr></thead>
+        <tbody id="compBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>How the daily update works</h2>
+    <p id="pulseDetail"></p>
+    <p class="fine">Asking-price signals update daily; confirmed sold prices only appear when auctions/dealers
+    publish them, so ranges move gradually. If a data source breaks or blocks the updater, the last good
+    snapshot stays in place &mdash; the checker never prices off corrupt data.</p>
+  </section>
+</main>
+
+<footer class="wrap fine">
+  <p>Estimates from December 2026 market research (auction solds, dealer sold-flags, KBB, discounted asks).
+  A pricing guide, not an appraisal. Verify title, receipts, and condition in person.</p>
+</footer>
+
+<button id="estimateBar" class="estimate-bar" type="button" aria-label="Jump to full estimate">
+  <span id="estimateBarText">Realistic sale</span>
+</button>
+
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
