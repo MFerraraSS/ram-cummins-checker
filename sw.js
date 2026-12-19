@@ -1,12 +1,12 @@
 /* Service worker: app shell cache-first, data.json network-first.
    Bump SHELL_VERSION when index.html/styles.css/app.js/calc.js change. */
 'use strict';
-var SHELL_VERSION = 'ram-checker-shell-v1';
+var SHELL_VERSION = 'ram-checker-shell-v2';
 var DATA_CACHE = 'ram-checker-data-v1';
 var SHELL = [
   './',
   './index.html',
-  './styles.css',
+  './styles.css?v=2',
   './app.js',
   './calc.js',
   './manifest.webmanifest',
