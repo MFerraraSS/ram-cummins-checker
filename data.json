@@ -1,1 +1,737 @@
-{"adjustments":{"aisin":2000,"bed":{"flatbed":-3500,"qualityFlatbed":1000,"stock":0},"cab":{"crew":0,"mega":3000,"regularAuto":-8000,"regularG56":-4500},"dealerAskMultiplier":{"auto":1.08,"g56Other":1.12,"g56Tier2or3":1.2},"deleteStatus":{"documented":1000,"emissionsState":-4000,"intact":0,"undocumented":-3000},"freshPowertrain":{"documentedBoth":12000,"documentedBuiltTrans":4500,"documentedClutch":1500,"documentedMotor":7500,"none":0,"undocumented":0},"interior":{"good":0,"leatherSwap":1000,"mint":1500,"worn":-2500},"lift":{"bigCheap":-2000,"quality":2000,"stock":0},"model":{"2500":0,"3500dually":2000,"3500duallyWorkGrade":0,"3500srw":1000},"rangeMinDollars":1500,"rangePct":0.07,"rangePctWide":0.12,"rebuiltTitleMultiplier":0.65,"rust":{"normal":0,"rot":-7500,"rustFree":2000,"surface":-3000},"trim":{"bighorn":0,"laramie":5000,"longhorn":8500,"slt":-750,"tradesman":-4000},"trimHalveAboveMiles":200000,"twoWheelDrive":-5500,"yearPerYearFrom2015_5":2000},"baselineAsking":{"byYear":{"2013":null,"2014":23499,"2015":26046,"2016":27449,"2017":28392,"2018":30924},"source":"CarGurus nationwide average asking price, Ram 2500 all engines/trims, mid-Dec 2026","sourceUrl":"https://www.cargurus.com/Cars/l-Used-RAM-2500-d2102"},"comps":[{"date":"2026-10-29","location":"Lancaster PA","miles":103400,"price":27500,"truck":"2016 2500 Tradesman Crew 4x4 G56, prior rear-end collision","type":"Sold","url":"https://carsandbids.com/search/ram/2500"},{"date":"2026-08-21","location":"Zirconia NC","miles":154500,"price":27750,"truck":"2016 2500 Laramie Mega 4x4 auto, minor-damage history","type":"Sold","url":"https://carsandbids.com/auctions/36YRDvEP/2016-ram-2500-laramie-mega-cab-4x4"},{"date":"2025-10-31","location":"San Antonio TX","miles":30500,"price":48000,"truck":"2017 2500 Laramie Crew 4x4 auto, 1-owner TX","type":"Sold","url":"https://carsandbids.com/auctions/3pzVMvZZ/2017-ram-2500-laramie-crew-cab-4x4"},{"date":"2026-12","location":"Caledonia WI","miles":23061,"price":45500,"truck":"2016 2500 Laramie Mega 4x4 auto","type":"Sold","url":"https://lowmilesnomiles.com/auctions/2016-ram-2500-laramie-megacab-auction"},{"date":"2025-06-05","location":"Tacoma WA","miles":49800,"price":26000,"truck":"2017 2500 Laramie Crew 4x4 auto, extensive mods","type":"Bid / no sale","url":"https://carsandbids.com/search/ram/2500"},{"date":"2024-05-18","location":"Indianapolis IN","miles":63695,"price":49500,"truck":"2016 2500 Laramie, BDS lift (Mecum Indy)","type":"Sold","url":"https://auto.ae/blog/car/purchase/ram/ram-hd-2500/ram-2500-laramie-pickup-2016/428038/"},{"date":"n/d","location":"Mecum","miles":183975,"price":31900,"truck":"2015 2500 Crew manual, deleted/tuned (Mecum)","type":"Sold","url":"https://auto.ae/blog/car/ram/2500/"},{"date":"2026-12","location":"Kernersville NC","miles":125105,"price":41995,"truck":"2015 2500 Tradesman Crew G56 T&D, dual-disc","type":"Ask, marked Sold","url":"https://www.dieseltrucksnc.com/Inventory/Details/5fb03461-5379-4ca8-93c2-1d77e69fdc3b"},{"date":"2026-12","location":"NC","miles":200880,"price":36898,"truck":"2016 2500 Tradesman Crew G56 T&D, level/wheels","type":"Ask, marked Sold","url":"https://www.dieseltrucksnc.com/Inventory/Details/8d3cdf39-a88e-4ede-82e2-27fe31a786c0"},{"date":"n/d","location":"Shirley IN","miles":188204,"price":18704,"truck":"2016 2500 Tradesman G56","type":"Sold","url":"https://www.indytruckco.com/vehicle-details/2016-ram-2500-tradesman-truck-c12f93084d7a4726862cdeb7788528d5"},{"date":"2026-12","location":"NC","miles":119405,"price":43898,"truck":"2018 2500 Tradesman Crew G56 T&D","type":"Asking","url":"https://www.dieseltrucksnc.com/Inventory/Details/4f47ee4d-ab2b-4a71-a153-03cf20e9402d"},{"date":"2026-12","location":"NC","miles":125070,"price":44898,"truck":"2018 2500 Tradesman Crew G56 T&D longbed, dual-disc","type":"Asking","url":"https://www.dieseltrucksnc.com/Inventory/Details/14a4f106-cf83-47a6-8fa2-1ab5e08ca3e9"},{"date":"2026-12","location":"NC","miles":148158,"price":39995,"truck":"2014 2500 Tradesman Crew G56 T&D","type":"Asking","url":"https://www.dieseltrucksnc.com/Inventory/Details/c7cdaa9e-0a10-4e94-b1c0-607e04e117ab"},{"date":"2026-12","location":"NC","miles":146980,"price":38898,"truck":"2016 2500 Tradesman Crew G56 Rocky Ridge","type":"Asking","url":"https://www.dieseltrucksnc.com/Inventory/Details/1885c8fe-baed-4c0a-9b65-25bec38e5def"},{"date":"2026-12","location":"NC","miles":53620,"price":51898,"truck":"2016 2500 Tradesman Regular Cab G56","type":"Asking","url":"https://www.dieseltrucksnc.com/Inventory/Details/1a1411bd-2bcd-4334-9ff3-8a90073ae243"},{"date":"2026-12-01","location":"Jackson Automotive","miles":113000,"price":43900,"truck":"2018 2500 Tradesman Crew 4x4 G56","type":"Asking","url":"https://www.facebook.com/jacksonautomotivellc/posts/pfbid0GZr3uJazNhiDrvA75TsPujAq8Pit3CwiC9LHx268FMgio6ocmReqGBijpW29bHp6l"},{"date":"2026-12","location":"Houston TX","miles":83000,"price":51995,"truck":"2018 2500 Tradesman G56, 1-owner","type":"Asking","url":"https://www.dieselofhouston.com/details/used-2018-ram-2500/125114263"},{"date":"2026-01","location":"Westville NJ","miles":112943,"price":59500,"truck":"2016 2500 Laramie Crew G56, pristine","type":"Asking","url":"https://www.instagram.com/p/DTn9tt-jfVz/"},{"date":"2026-06","location":"NJ","miles":72850,"price":59500,"truck":"2015 2500 Tradesman Crew G56 lifted","type":"Asking","url":"https://www.instagram.com/p/DZDWtnKlvYS/"},{"date":"2026-12","location":"NJ","miles":92360,"price":42900,"truck":"2015 3500 SRW Crew G56 leveled, new wheels/tires","type":"Asking","url":"https://vms.autorevo.com/ebrochure/6900883.pdf"},{"date":"2026-12","location":"NJ","miles":114864,"price":39900,"truck":"2015 3500 SRW Crew G56","type":"Asking","url":"https://vms.autorevo.com/ebrochure/6844841.pdf"},{"date":"2026-12","location":"NJ","miles":81960,"price":44900,"truck":"2015 2500 SLT Crew auto, S467/100% inj./built Suncoast trans","type":"Asking","url":"https://vms.autorevo.com/ebrochure/6936844.pdf"},{"date":"2026-12","location":"NJ","miles":75430,"price":49900,"truck":"2016 2500 Big Horn Crew auto lifted","type":"Asking","url":"https://vms.autorevo.com/ebrochure/7014990.pdf"},{"date":"2026-12","location":"Gladstone OR","miles":80910,"price":41100,"truck":"2018 2500 Laramie Crew 4x4 auto","type":"Asking","url":"https://www.autotowngmc.com/used-Gladstone-2018-RAM-2500-Laramie+4x4+Crew+Cab+64+Box-3C6UR5FL4JG193330"},{"date":"2026-12","location":"Blair NE","miles":82563,"price":39165,"truck":"2018 2500 Laramie Crew 4x4 auto","type":"Asking","url":"https://www.capitalone.com/cars/vehicle-details/2018/Ram/2500/Laramie/3C6UR5FL4JG224382"},{"date":"2026-12","location":"Mesa AZ","miles":82397,"price":36611,"truck":"2018 2500 Laramie 2WD Crew auto","type":"Asking","url":"https://www.courtesynissanofmesa.com/inventory/used-2018-ram-2500-laramie-rwd-4d-crew-cab-3c6ur4fl0jg377142/"},{"date":"2026-12","location":"UT","miles":88123,"price":38995,"truck":"2016 2500 Laramie Mega auto (two listings 88-100k mi)","type":"Asking","url":"https://truckranch.com/for-sale/used-ram-2500-laramie/2016-ram-2500-laramie-3c6ur5nl2gg287362"},{"date":"2026-12","location":"Frederick","miles":108118,"price":29995,"truck":"2016 2500 Tradesman Crew auto, 1-owner","type":"Asking","url":"https://truckranch.com/for-sale/used-frederick/3c6ur5cl6gg391081"},{"date":"2026-12","location":"ND","miles":149193,"price":24000,"truck":"2015 2500 Tradesman Crew 4x4 auto","type":"Asking","url":"https://eidechrysler.com/for-sale/vin/3c6ur5cl7fg708798"},{"date":"2026-12","location":"Nashville TN","miles":163665,"price":25640,"truck":"2013 2500 SLT Crew auto deleted","type":"Asking","url":"https://www.capitalone.com/cars/vehicle-details/2013/Ram/2500/SLT/3C6UR5DL6DG563586"},{"date":"2026-12","location":"Salem OR","miles":176268,"price":24395,"truck":"2016 2500 Big Horn Crew auto","type":"Asking","url":"https://www.truecar.com/used-cars-for-sale/listing/3C6UR5DL3GG113270/2016-ram-2500/"},{"date":"2026-12","location":"Truck Ranch","miles":229570,"price":19395,"truck":"2013 2500 Laramie Crew auto","type":"Asking","url":"https://truckranch.com/for-sale/used-ram-2500-laramie/2013-ram-2500-laramie-3c6ur5fl6dg600441"},{"date":"2026-12","location":"N. Little Rock AR","miles":219632,"price":16062,"truck":"2013 2500 Tradesman Crew auto","type":"Asking","url":"https://www.mclartymazda.com/inventory/used-2013-ram-2500-tradesman-four-wheel-drive-standard-bed-3c6ur5cl2dg594657/"},{"date":"2026-12","location":"Twin Falls ID","miles":141416,"price":29999,"truck":"2018 3500 Tradesman Crew 4x4 68RFE","type":"Asking","url":"https://www.mwmotor.com/vehicle/used-2018-ram-3500-tradesman-4x4-4dr-crew-cab-8-f-3c63r3gl4jg360820/"},{"date":"2026-12","location":"Colorado Springs CO","miles":122692,"price":40020,"truck":"2016 3500 Laramie dually auto (cut from $41,620)","type":"Asking","url":"https://www.commercialtrucktrader.com/listing/5043068649"},{"date":"2026-12","location":"Midlothian TX","miles":180185,"price":35995,"truck":"2016 3500 Laramie dually auto","type":"Asking","url":"https://www.commercialtrucktrader.com/listing/5043412251"},{"date":"2026-01","location":"Fort Worth TX","miles":182000,"price":13000,"truck":"2016 2500 Crew flatbed deleted, rebuilt title","type":"Asking","url":"https://www.facebook.com/groups/283694825612657/permalink/1833907170591407/"},{"date":"2026-12","location":"Tompkinsville KY","miles":160100,"price":26900,"truck":"2017 2500 Laramie Crew auto deleted, KY rebuilt title","type":"Asking","url":"https://www.lsn.com/trucks/17-ram-2500-laramie-6-7-cummins-auto-4x4/20723610.html"},{"date":"2026-02","location":"Norton KS","miles":238000,"price":18900,"truck":"2016 2500 Crew longbed flatbed deleted","type":"Asking","url":"https://www.facebook.com/groups/283694825612657/permalink/1869516267030497/"},{"date":"2026-11","location":"Threads listing","miles":220617,"price":23500,"truck":"2016 2500 flatbed, clean Carfax","type":"Asking","url":"https://www.threads.com/@brandinsswapshop/post/DgTI7TLnKNl"}],"matrix":{"68rfe":{"1":[[48000,62000],[42000,54000],[36000,46000],[30000,40000],[24000,34000]],"2":[[40000,48000],[34000,42000],[29000,36000],[24000,31000],[19000,26000]],"3":[[36000,44000],[29000,36000],[24000,30000],[19000,25000],[15000,20000]],"4":[[31000,37000],[25000,31000],[20000,26000],[16000,21000],[12000,17000]],"5":[null,null,[17000,22000],[14000,19000],[11000,16000]]},"g56":{"1":[[54000,68000],[47000,60000],[40000,50000],[33000,43000],[26000,36000]],"2":[[45000,55000],[38000,47000],[32000,40000],[26000,34000],[20000,28000]],"3":[[41000,50000],[34000,42000],[28000,35000],[22000,29000],[17000,23000]],"4":[[35000,42000],[29000,36000],[23000,30000],[18000,24000],[14000,19000]],"5":[null,null,[19000,25000],[16000,22000],[12000,18000]]}},"meta":{"baselineDate":"2026-12-18","coverage":"2013-2018 Ram 2500/3500 6.7L Cummins","lastUpdated":"2026-12-18","notes":"Matrix values are realistic private-party sale ranges in USD, not asking prices. Specialty-dealer asks for clean G56 trucks run 15-30% higher. Tier 1 and 250k+ Tier 1-2 cells are low confidence (thin sold data).","referenceTruck":"Ram 2500 Crew Cab 4x4, SLT/Big Horn, clean title, 2015-16 model-year midpoint, private-party sale","title":"Ram Cummins Tiered Market Checker"},"mileageBands":[{"id":"lt100","label":"<100k","max":100000},{"id":"100-150","label":"100-150k","max":150000},{"id":"150-200","label":"150-200k","max":200000},{"id":"200-250","label":"200-250k","max":250000},{"id":"250plus","label":"250k+","max":null}],"pulse":{"askingByYear":{"2013":null,"2014":23499,"2015":26046,"2016":27449,"2017":28392,"2018":30924},"auctionResults":[],"driftNote":"Baseline snapshot. The daily updater recomputes drift vs. this baseline; the checker applies it as a separate labeled line.","driftPct":0,"lastUpdated":"2026-12-18","status":"baseline"},"tiers":[{"description":"Built motor/trans, repaint/restoration-level presentation, documented, show-quality.","id":1,"name":"Super clean built"},{"description":"Tuned/deleted, lift/wheels, bolt-ons, well kept, some documentation.","id":2,"name":"Clean modified"},{"description":"Original, well maintained, good cosmetics.","id":3,"name":"Clean stock"},{"description":"Runs and drives well, serviced, honest wear, stock or near-stock.","id":4,"name":"Basic serviced"},{"description":"250k+ miles or work-truck condition, cosmetic wear, needs minor stuff.","id":5,"name":"High-mile / work grade"}]}
+{
+  "adjustments": {
+    "aisin": 2000,
+    "bed": {
+      "flatbed": -3500,
+      "qualityFlatbed": 1000,
+      "stock": 0
+    },
+    "cab": {
+      "crew": 0,
+      "mega": 3000,
+      "regularAuto": -8000,
+      "regularG56": -4500
+    },
+    "dealerAskMultiplier": {
+      "auto": 1.08,
+      "g56Other": 1.12,
+      "g56Tier2or3": 1.2
+    },
+    "deleteStatus": {
+      "documented": 1000,
+      "emissionsState": -4000,
+      "intact": 0,
+      "undocumented": -3000
+    },
+    "freshPowertrain": {
+      "documentedBoth": 12000,
+      "documentedBuiltTrans": 4500,
+      "documentedClutch": 1500,
+      "documentedMotor": 7500,
+      "none": 0,
+      "undocumented": 0
+    },
+    "interior": {
+      "good": 0,
+      "leatherSwap": 1000,
+      "mint": 1500,
+      "worn": -2500
+    },
+    "lift": {
+      "bigCheap": -2000,
+      "quality": 2000,
+      "stock": 0
+    },
+    "model": {
+      "2500": 0,
+      "3500dually": 2000,
+      "3500duallyWorkGrade": 0,
+      "3500srw": 1000
+    },
+    "rangeMinDollars": 1500,
+    "rangePct": 0.07,
+    "rangePctWide": 0.12,
+    "rebuiltTitleMultiplier": 0.65,
+    "rust": {
+      "normal": 0,
+      "rot": -7500,
+      "rustFree": 2000,
+      "surface": -3000
+    },
+    "trim": {
+      "bighorn": 0,
+      "laramie": 5000,
+      "longhorn": 8500,
+      "slt": -750,
+      "tradesman": -4000
+    },
+    "trimHalveAboveMiles": 200000,
+    "twoWheelDrive": -5500,
+    "yearPerYearFrom2015_5": 2000
+  },
+  "baselineAsking": {
+    "byYear": {
+      "2013": null,
+      "2014": 23499,
+      "2015": 26046,
+      "2016": 27449,
+      "2017": 28392,
+      "2018": 30924
+    },
+    "source": "CarGurus nationwide average asking price, Ram 2500 all engines/trims, mid-Dec 2026",
+    "sourceUrl": "https://www.cargurus.com/Cars/l-Used-RAM-2500-d2102"
+  },
+  "comps": [
+    {
+      "date": "2026-10-29",
+      "location": "Lancaster PA",
+      "miles": 103400,
+      "price": 27500,
+      "truck": "2016 2500 Tradesman Crew 4x4 G56, prior rear-end collision",
+      "type": "Sold",
+      "url": "https://carsandbids.com/search/ram/2500"
+    },
+    {
+      "date": "2026-08-21",
+      "location": "Zirconia NC",
+      "miles": 154500,
+      "price": 27750,
+      "truck": "2016 2500 Laramie Mega 4x4 auto, minor-damage history",
+      "type": "Sold",
+      "url": "https://carsandbids.com/auctions/36YRDvEP/2016-ram-2500-laramie-mega-cab-4x4"
+    },
+    {
+      "date": "2025-10-31",
+      "location": "San Antonio TX",
+      "miles": 30500,
+      "price": 48000,
+      "truck": "2017 2500 Laramie Crew 4x4 auto, 1-owner TX",
+      "type": "Sold",
+      "url": "https://carsandbids.com/auctions/3pzVMvZZ/2017-ram-2500-laramie-crew-cab-4x4"
+    },
+    {
+      "date": "2026-12",
+      "location": "Caledonia WI",
+      "miles": 23061,
+      "price": 45500,
+      "truck": "2016 2500 Laramie Mega 4x4 auto",
+      "type": "Sold",
+      "url": "https://lowmilesnomiles.com/auctions/2016-ram-2500-laramie-megacab-auction"
+    },
+    {
+      "date": "2025-06-05",
+      "location": "Tacoma WA",
+      "miles": 49800,
+      "price": 26000,
+      "truck": "2017 2500 Laramie Crew 4x4 auto, extensive mods",
+      "type": "Bid / no sale",
+      "url": "https://carsandbids.com/search/ram/2500"
+    },
+    {
+      "date": "2024-05-18",
+      "location": "Indianapolis IN",
+      "miles": 63695,
+      "price": 49500,
+      "truck": "2016 2500 Laramie, BDS lift (Mecum Indy)",
+      "type": "Sold",
+      "url": "https://auto.ae/blog/car/purchase/ram/ram-hd-2500/ram-2500-laramie-pickup-2016/428038/"
+    },
+    {
+      "date": "n/d",
+      "location": "Mecum",
+      "miles": 183975,
+      "price": 31900,
+      "truck": "2015 2500 Crew manual, deleted/tuned (Mecum)",
+      "type": "Sold",
+      "url": "https://auto.ae/blog/car/ram/2500/"
+    },
+    {
+      "date": "2026-12",
+      "location": "Kernersville NC",
+      "miles": 125105,
+      "price": 41995,
+      "truck": "2015 2500 Tradesman Crew G56 T&D, dual-disc",
+      "type": "Ask, marked Sold",
+      "url": "https://www.dieseltrucksnc.com/Inventory/Details/5fb03461-5379-4ca8-93c2-1d77e69fdc3b"
+    },
+    {
+      "date": "2026-12",
+      "location": "NC",
+      "miles": 200880,
+      "price": 36898,
+      "truck": "2016 2500 Tradesman Crew G56 T&D, level/wheels",
+      "type": "Ask, marked Sold",
+      "url": "https://www.dieseltrucksnc.com/Inventory/Details/8d3cdf39-a88e-4ede-82e2-27fe31a786c0"
+    },
+    {
+      "date": "n/d",
+      "location": "Shirley IN",
+      "miles": 188204,
+      "price": 18704,
+      "truck": "2016 2500 Tradesman G56",
+      "type": "Sold",
+      "url": "https://www.indytruckco.com/vehicle-details/2016-ram-2500-tradesman-truck-c12f93084d7a4726862cdeb7788528d5"
+    },
+    {
+      "date": "2026-12",
+      "location": "NC",
+      "miles": 119405,
+      "price": 43898,
+      "truck": "2018 2500 Tradesman Crew G56 T&D",
+      "type": "Asking",
+      "url": "https://www.dieseltrucksnc.com/Inventory/Details/4f47ee4d-ab2b-4a71-a153-03cf20e9402d"
+    },
+    {
+      "date": "2026-12",
+      "location": "NC",
+      "miles": 125070,
+      "price": 44898,
+      "truck": "2018 2500 Tradesman Crew G56 T&D longbed, dual-disc",
+      "type": "Asking",
+      "url": "https://www.dieseltrucksnc.com/Inventory/Details/14a4f106-cf83-47a6-8fa2-1ab5e08ca3e9"
+    },
+    {
+      "date": "2026-12",
+      "location": "NC",
+      "miles": 148158,
+      "price": 39995,
+      "truck": "2014 2500 Tradesman Crew G56 T&D",
+      "type": "Asking",
+      "url": "https://www.dieseltrucksnc.com/Inventory/Details/c7cdaa9e-0a10-4e94-b1c0-607e04e117ab"
+    },
+    {
+      "date": "2026-12",
+      "location": "NC",
+      "miles": 146980,
+      "price": 38898,
+      "truck": "2016 2500 Tradesman Crew G56 Rocky Ridge",
+      "type": "Asking",
+      "url": "https://www.dieseltrucksnc.com/Inventory/Details/1885c8fe-baed-4c0a-9b65-25bec38e5def"
+    },
+    {
+      "date": "2026-12",
+      "location": "NC",
+      "miles": 53620,
+      "price": 51898,
+      "truck": "2016 2500 Tradesman Regular Cab G56",
+      "type": "Asking",
+      "url": "https://www.dieseltrucksnc.com/Inventory/Details/1a1411bd-2bcd-4334-9ff3-8a90073ae243"
+    },
+    {
+      "date": "2026-12-01",
+      "location": "Jackson Automotive",
+      "miles": 113000,
+      "price": 43900,
+      "truck": "2018 2500 Tradesman Crew 4x4 G56",
+      "type": "Asking",
+      "url": "https://www.facebook.com/jacksonautomotivellc/posts/pfbid0GZr3uJazNhiDrvA75TsPujAq8Pit3CwiC9LHx268FMgio6ocmReqGBijpW29bHp6l"
+    },
+    {
+      "date": "2026-12",
+      "location": "Houston TX",
+      "miles": 83000,
+      "price": 51995,
+      "truck": "2018 2500 Tradesman G56, 1-owner",
+      "type": "Asking",
+      "url": "https://www.dieselofhouston.com/details/used-2018-ram-2500/125114263"
+    },
+    {
+      "date": "2026-01",
+      "location": "Westville NJ",
+      "miles": 112943,
+      "price": 59500,
+      "truck": "2016 2500 Laramie Crew G56, pristine",
+      "type": "Asking",
+      "url": "https://www.instagram.com/p/DTn9tt-jfVz/"
+    },
+    {
+      "date": "2026-06",
+      "location": "NJ",
+      "miles": 72850,
+      "price": 59500,
+      "truck": "2015 2500 Tradesman Crew G56 lifted",
+      "type": "Asking",
+      "url": "https://www.instagram.com/p/DZDWtnKlvYS/"
+    },
+    {
+      "date": "2026-12",
+      "location": "NJ",
+      "miles": 92360,
+      "price": 42900,
+      "truck": "2015 3500 SRW Crew G56 leveled, new wheels/tires",
+      "type": "Asking",
+      "url": "https://vms.autorevo.com/ebrochure/6900883.pdf"
+    },
+    {
+      "date": "2026-12",
+      "location": "NJ",
+      "miles": 114864,
+      "price": 39900,
+      "truck": "2015 3500 SRW Crew G56",
+      "type": "Asking",
+      "url": "https://vms.autorevo.com/ebrochure/6844841.pdf"
+    },
+    {
+      "date": "2026-12",
+      "location": "NJ",
+      "miles": 81960,
+      "price": 44900,
+      "truck": "2015 2500 SLT Crew auto, S467/100% inj./built Suncoast trans",
+      "type": "Asking",
+      "url": "https://vms.autorevo.com/ebrochure/6936844.pdf"
+    },
+    {
+      "date": "2026-12",
+      "location": "NJ",
+      "miles": 75430,
+      "price": 49900,
+      "truck": "2016 2500 Big Horn Crew auto lifted",
+      "type": "Asking",
+      "url": "https://vms.autorevo.com/ebrochure/7014990.pdf"
+    },
+    {
+      "date": "2026-12",
+      "location": "Gladstone OR",
+      "miles": 80910,
+      "price": 41100,
+      "truck": "2018 2500 Laramie Crew 4x4 auto",
+      "type": "Asking",
+      "url": "https://www.autotowngmc.com/used-Gladstone-2018-RAM-2500-Laramie+4x4+Crew+Cab+64+Box-3C6UR5FL4JG193330"
+    },
+    {
+      "date": "2026-12",
+      "location": "Blair NE",
+      "miles": 82563,
+      "price": 39165,
+      "truck": "2018 2500 Laramie Crew 4x4 auto",
+      "type": "Asking",
+      "url": "https://www.capitalone.com/cars/vehicle-details/2018/Ram/2500/Laramie/3C6UR5FL4JG224382"
+    },
+    {
+      "date": "2026-12",
+      "location": "Mesa AZ",
+      "miles": 82397,
+      "price": 36611,
+      "truck": "2018 2500 Laramie 2WD Crew auto",
+      "type": "Asking",
+      "url": "https://www.courtesynissanofmesa.com/inventory/used-2018-ram-2500-laramie-rwd-4d-crew-cab-3c6ur4fl0jg377142/"
+    },
+    {
+      "date": "2026-12",
+      "location": "UT",
+      "miles": 88123,
+      "price": 38995,
+      "truck": "2016 2500 Laramie Mega auto (two listings 88-100k mi)",
+      "type": "Asking",
+      "url": "https://truckranch.com/for-sale/used-ram-2500-laramie/2016-ram-2500-laramie-3c6ur5nl2gg287362"
+    },
+    {
+      "date": "2026-12",
+      "location": "Frederick",
+      "miles": 108118,
+      "price": 29995,
+      "truck": "2016 2500 Tradesman Crew auto, 1-owner",
+      "type": "Asking",
+      "url": "https://truckranch.com/for-sale/used-frederick/3c6ur5cl6gg391081"
+    },
+    {
+      "date": "2026-12",
+      "location": "ND",
+      "miles": 149193,
+      "price": 24000,
+      "truck": "2015 2500 Tradesman Crew 4x4 auto",
+      "type": "Asking",
+      "url": "https://eidechrysler.com/for-sale/vin/3c6ur5cl7fg708798"
+    },
+    {
+      "date": "2026-12",
+      "location": "Nashville TN",
+      "miles": 163665,
+      "price": 25640,
+      "truck": "2013 2500 SLT Crew auto deleted",
+      "type": "Asking",
+      "url": "https://www.capitalone.com/cars/vehicle-details/2013/Ram/2500/SLT/3C6UR5DL6DG563586"
+    },
+    {
+      "date": "2026-12",
+      "location": "Salem OR",
+      "miles": 176268,
+      "price": 24395,
+      "truck": "2016 2500 Big Horn Crew auto",
+      "type": "Asking",
+      "url": "https://www.truecar.com/used-cars-for-sale/listing/3C6UR5DL3GG113270/2016-ram-2500/"
+    },
+    {
+      "date": "2026-12",
+      "location": "Truck Ranch",
+      "miles": 229570,
+      "price": 19395,
+      "truck": "2013 2500 Laramie Crew auto",
+      "type": "Asking",
+      "url": "https://truckranch.com/for-sale/used-ram-2500-laramie/2013-ram-2500-laramie-3c6ur5fl6dg600441"
+    },
+    {
+      "date": "2026-12",
+      "location": "N. Little Rock AR",
+      "miles": 219632,
+      "price": 16062,
+      "truck": "2013 2500 Tradesman Crew auto",
+      "type": "Asking",
+      "url": "https://www.mclartymazda.com/inventory/used-2013-ram-2500-tradesman-four-wheel-drive-standard-bed-3c6ur5cl2dg594657/"
+    },
+    {
+      "date": "2026-12",
+      "location": "Twin Falls ID",
+      "miles": 141416,
+      "price": 29999,
+      "truck": "2018 3500 Tradesman Crew 4x4 68RFE",
+      "type": "Asking",
+      "url": "https://www.mwmotor.com/vehicle/used-2018-ram-3500-tradesman-4x4-4dr-crew-cab-8-f-3c63r3gl4jg360820/"
+    },
+    {
+      "date": "2026-12",
+      "location": "Colorado Springs CO",
+      "miles": 122692,
+      "price": 40020,
+      "truck": "2016 3500 Laramie dually auto (cut from $41,620)",
+      "type": "Asking",
+      "url": "https://www.commercialtrucktrader.com/listing/5043068649"
+    },
+    {
+      "date": "2026-12",
+      "location": "Midlothian TX",
+      "miles": 180185,
+      "price": 35995,
+      "truck": "2016 3500 Laramie dually auto",
+      "type": "Asking",
+      "url": "https://www.commercialtrucktrader.com/listing/5043412251"
+    },
+    {
+      "date": "2026-01",
+      "location": "Fort Worth TX",
+      "miles": 182000,
+      "price": 13000,
+      "truck": "2016 2500 Crew flatbed deleted, rebuilt title",
+      "type": "Asking",
+      "url": "https://www.facebook.com/groups/283694825612657/permalink/1833907170591407/"
+    },
+    {
+      "date": "2026-12",
+      "location": "Tompkinsville KY",
+      "miles": 160100,
+      "price": 26900,
+      "truck": "2017 2500 Laramie Crew auto deleted, KY rebuilt title",
+      "type": "Asking",
+      "url": "https://www.lsn.com/trucks/17-ram-2500-laramie-6-7-cummins-auto-4x4/20723610.html"
+    },
+    {
+      "date": "2026-02",
+      "location": "Norton KS",
+      "miles": 238000,
+      "price": 18900,
+      "truck": "2016 2500 Crew longbed flatbed deleted",
+      "type": "Asking",
+      "url": "https://www.facebook.com/groups/283694825612657/permalink/1869516267030497/"
+    },
+    {
+      "date": "2026-11",
+      "location": "Threads listing",
+      "miles": 220617,
+      "price": 23500,
+      "truck": "2016 2500 flatbed, clean Carfax",
+      "type": "Asking",
+      "url": "https://www.threads.com/@brandinsswapshop/post/DgTI7TLnKNl"
+    }
+  ],
+  "matrix": {
+    "68rfe": {
+      "1": [
+        [
+          48000,
+          62000
+        ],
+        [
+          42000,
+          54000
+        ],
+        [
+          36000,
+          46000
+        ],
+        [
+          30000,
+          40000
+        ],
+        [
+          24000,
+          34000
+        ]
+      ],
+      "2": [
+        [
+          40000,
+          48000
+        ],
+        [
+          34000,
+          42000
+        ],
+        [
+          29000,
+          36000
+        ],
+        [
+          24000,
+          31000
+        ],
+        [
+          19000,
+          26000
+        ]
+      ],
+      "3": [
+        [
+          36000,
+          44000
+        ],
+        [
+          29000,
+          36000
+        ],
+        [
+          24000,
+          30000
+        ],
+        [
+          19000,
+          25000
+        ],
+        [
+          15000,
+          20000
+        ]
+      ],
+      "4": [
+        [
+          31000,
+          37000
+        ],
+        [
+          25000,
+          31000
+        ],
+        [
+          20000,
+          26000
+        ],
+        [
+          16000,
+          21000
+        ],
+        [
+          12000,
+          17000
+        ]
+      ],
+      "5": [
+        null,
+        null,
+        [
+          17000,
+          22000
+        ],
+        [
+          14000,
+          19000
+        ],
+        [
+          11000,
+          16000
+        ]
+      ]
+    },
+    "g56": {
+      "1": [
+        [
+          54000,
+          68000
+        ],
+        [
+          47000,
+          60000
+        ],
+        [
+          40000,
+          50000
+        ],
+        [
+          33000,
+          43000
+        ],
+        [
+          26000,
+          36000
+        ]
+      ],
+      "2": [
+        [
+          45000,
+          55000
+        ],
+        [
+          38000,
+          47000
+        ],
+        [
+          32000,
+          40000
+        ],
+        [
+          26000,
+          34000
+        ],
+        [
+          20000,
+          28000
+        ]
+      ],
+      "3": [
+        [
+          41000,
+          50000
+        ],
+        [
+          34000,
+          42000
+        ],
+        [
+          28000,
+          35000
+        ],
+        [
+          22000,
+          29000
+        ],
+        [
+          17000,
+          23000
+        ]
+      ],
+      "4": [
+        [
+          35000,
+          42000
+        ],
+        [
+          29000,
+          36000
+        ],
+        [
+          23000,
+          30000
+        ],
+        [
+          18000,
+          24000
+        ],
+        [
+          14000,
+          19000
+        ]
+      ],
+      "5": [
+        null,
+        null,
+        [
+          19000,
+          25000
+        ],
+        [
+          16000,
+          22000
+        ],
+        [
+          12000,
+          18000
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "baselineDate": "2026-12-18",
+    "coverage": "2013-2018 Ram 2500/3500 6.7L Cummins",
+    "lastUpdated": "2026-12-25",
+    "notes": "Matrix values are realistic private-party sale ranges in USD, not asking prices. Specialty-dealer asks for clean G56 trucks run 15-30% higher. Tier 1 and 250k+ Tier 1-2 cells are low confidence (thin sold data).",
+    "referenceTruck": "Ram 2500 Crew Cab 4x4, SLT/Big Horn, clean title, 2015-16 model-year midpoint, private-party sale",
+    "title": "Ram Cummins Tiered Market Checker"
+  },
+  "mileageBands": [
+    {
+      "id": "lt100",
+      "label": "<100k",
+      "max": 100000
+    },
+    {
+      "id": "100-150",
+      "label": "100-150k",
+      "max": 150000
+    },
+    {
+      "id": "150-200",
+      "label": "150-200k",
+      "max": 200000
+    },
+    {
+      "id": "200-250",
+      "label": "200-250k",
+      "max": 250000
+    },
+    {
+      "id": "250plus",
+      "label": "250k+",
+      "max": null
+    }
+  ],
+  "pulse": {
+    "lastUpdated": "2026-12-25",
+    "askingByYear": {
+      "2013": null,
+      "2014": 23618,
+      "2015": 25914,
+      "2016": 27460,
+      "2017": 28360,
+      "2018": 30758
+    },
+    "driftPct": -0.0012,
+    "driftNote": "Asking-price drift vs the Dec 18, 2026 baseline, from CarGurus average asking prices by model year. The checker applies it as a separate labeled line.",
+    "auctionResults": [],
+    "status": "updated"
+  },
+  "tiers": [
+    {
+      "description": "Built motor/trans, repaint/restoration-level presentation, documented, show-quality.",
+      "id": 1,
+      "name": "Super clean built"
+    },
+    {
+      "description": "Tuned/deleted, lift/wheels, bolt-ons, well kept, some documentation.",
+      "id": 2,
+      "name": "Clean modified"
+    },
+    {
+      "description": "Original, well maintained, good cosmetics.",
+      "id": 3,
+      "name": "Clean stock"
+    },
+    {
+      "description": "Runs and drives well, serviced, honest wear, stock or near-stock.",
+      "id": 4,
+      "name": "Basic serviced"
+    },
+    {
+      "description": "250k+ miles or work-truck condition, cosmetic wear, needs minor stuff.",
+      "id": 5,
+      "name": "High-mile / work grade"
+    }
+  ]
+}
