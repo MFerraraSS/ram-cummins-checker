@@ -1,0 +1,51 @@
+name: Update market data daily
+
+# Runs the updater once a day and commits data.json if it changed.
+# On GitHub Pages / Netlify / Vercel / Cloudflare Pages, that commit
+# automatically redeploys the site with the fresh snapshot.
+#
+# Change the update time by editing the cron line below.
+# Cron is in UTC. "23 12 * * *" = 12:23 UTC daily
+# (about 6:23 AM Central Standard / 7:23 AM Central Daylight).
+# Pick an odd minute like :23 so you are not in the top-of-hour rush.
+
+on:
+  schedule:
+    - cron: "23 12 * * *"
+  workflow_dispatch: {}   # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-market-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run market data updater
+        # Fail-safe by design: if a source blocks us or changes markup,
+        # the script keeps the last good data.json and exits 0.
+        run: python3 scripts/update_data.py
+
+      - name: Commit data.json if it changed
+        run: |
+          if git diff --quiet -- data.json; then
+            echo "No market data change today."
+            exit 0
+          fi
+          git config user.name "market-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data.json
+          git commit -m "Update market data $(date -u +%F)"
+          git push
