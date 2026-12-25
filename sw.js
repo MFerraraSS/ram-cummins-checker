@@ -1,7 +1,7 @@
 /* Service worker: app shell cache-first, data.json network-first.
    Bump SHELL_VERSION when index.html/styles.css/app.js/calc.js change. */
 'use strict';
-var SHELL_VERSION = 'ram-checker-shell-v2';
+var SHELL_VERSION = 'ram-checker-shell-v3';
 var DATA_CACHE = 'ram-checker-data-v1';
 var SHELL = [
   './',
@@ -10,9 +10,9 @@ var SHELL = [
   './app.js',
   './calc.js',
   './manifest.webmanifest',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/apple-touch-icon.png'
+  './icon-192.png',
+  './icon-512.png',
+  './apple-touch-icon.png'
 ];
 
 self.addEventListener('install', function (event) {
