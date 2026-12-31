@@ -660,7 +660,7 @@
   "meta": {
     "baselineDate": "2026-12-18",
     "coverage": "2013-2018 Ram 2500/3500 6.7L Cummins",
-    "lastUpdated": "2026-12-30",
+    "lastUpdated": "2026-12-31",
     "notes": "Matrix values are realistic private-party sale ranges in USD, not asking prices. Specialty-dealer asks for clean G56 trucks run 15-30% higher. Tier 1 and 250k+ Tier 1-2 cells are low confidence (thin sold data).",
     "referenceTruck": "Ram 2500 Crew Cab 4x4, SLT/Big Horn, clean title, 2015-16 model-year midpoint, private-party sale",
     "title": "Ram Cummins Tiered Market Checker"
@@ -693,7 +693,7 @@
     }
   ],
   "pulse": {
-    "lastUpdated": "2026-12-30",
+    "lastUpdated": "2026-12-31",
     "askingByYear": {
       "2013": null,
       "2014": 23439,
